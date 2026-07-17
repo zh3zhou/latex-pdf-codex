@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue]{hyperref}
+
+\title{LaTeX PDF for Codex: Smoke Test}
+\author{Plugin validation fixture}
+\date{July 17, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This one-page fixture verifies the public plugin's preflight, compilation, text extraction, and rendering path. It is validation material, not a scientific preprint.
+\end{abstract}
+
+\section{Expected workflow}
+
+The agent should inspect the project, select a compatible engine, compile into an isolated build directory, scan the PDF text, and render the page for visual review.
+
+\[
+  \mathrm{source} \longrightarrow \mathrm{compile} \longrightarrow
+  \mathrm{mechanical\ check} \longrightarrow \mathrm{visual\ review}.
+\]
+
+Public upload remains a separate human-approved action.
+
+\end{document}

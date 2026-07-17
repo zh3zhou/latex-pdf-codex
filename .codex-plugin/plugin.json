@@ -1,0 +1,29 @@
+{
+  "name": "latex-pdf-codex",
+  "version": "0.1.0",
+  "description": "Agent-guided LaTeX setup, compilation, debugging, and PDF verification for Codex.",
+  "author": {
+    "name": "zh3zhou",
+    "email": "zhezhouzhezhou211@gmail.com",
+    "url": "https://github.com/zh3zhou"
+  },
+  "homepage": "https://github.com/zh3zhou/latex-pdf-codex",
+  "repository": "https://github.com/zh3zhou/latex-pdf-codex",
+  "license": "MIT",
+  "keywords": ["codex", "latex", "pdf", "tectonic", "academic-writing"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "LaTeX PDF for Codex",
+    "shortDescription": "Guided LaTeX setup, compilation, and PDF checks",
+    "longDescription": "Helps Codex inspect a LaTeX project, guide the user through a safe TeX runtime setup, compile with Tectonic or a conventional TeX toolchain, diagnose failures, and verify the resulting PDF before delivery.",
+    "developerName": "zh3zhou",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://github.com/zh3zhou/latex-pdf-codex",
+    "defaultPrompt": [
+      "Use $latex-pdf to inspect this project and guide me to a compiled PDF.",
+      "Use $latex-pdf to install the smallest suitable TeX runtime with my approval.",
+      "Use $latex-pdf to diagnose this LaTeX error and verify the repaired PDF."
+    ]
+  }
+}

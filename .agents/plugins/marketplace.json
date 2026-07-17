@@ -1,0 +1,20 @@
+{
+  "name": "latex-pdf-codex",
+  "interface": {
+    "displayName": "LaTeX PDF for Codex"
+  },
+  "plugins": [
+    {
+      "name": "latex-pdf-codex",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "LaTeX PDF"
+  short_description: "Generate LaTeX and verify publication-ready PDFs"
+  default_prompt: "Use $latex-pdf to guide setup, generate LaTeX, compile the PDF, and verify the result."
